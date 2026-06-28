@@ -1,1 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineNuvem - Filmes e Séries</title>
+    <style>
+        body { background-color: #141414; color: white; font-family: Arial, sans-serif; margin: 0; padding: 20px; }
+        header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #E50914; padding-bottom: 10px; }
+        h1 { color: #E50914; margin: 0; }
+        .catalogo { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
+        .filme-card { background: #222; border-radius: 8px; overflow: hidden; text-align: center; padding-bottom: 15px; }
+        .filme-card img { width: 100%; height: 280px; object-fit: cover; }
+        .filme-card h3 { margin: 10px 0; font-size: 16px; }
+        .btn-assistir { background: #E50914; color: white; text-decoration: none; padding: 8px 15px; border-radius: 4px; display: inline-block; font-weight: bold; }
+        .btn-assistir:hover { background: #b80710; }
+    </style>
+</head>
+<body>
 
+    <header>
+        <h1>CineNuvem</h1>
+        <nav><strong>Grátis para Sempre</strong></nav>
+    </header>
+
+    <div class="catalogo">
+        <!-- Card do Filme 1 -->
+        <div class="filme-card">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400" alt="Capa do Filme">
+            <h3>Nome do Filme 1 (2026)</h3>
+            <a href="LINK_DA_SUA_NUVEM_AQUI" target="_blank" class="btn-assistir">Assistir na Nuvem</a>
+        </div>
+
+        <!-- Card do Filme 2 -->
+        <div class="filme-card">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400" alt="Capa do Filme">
+            <h3>Nome do Filme 2 (2026)</h3>
+            <a href="LINK_DA_SUA_NUVEM_AQUI" target="_blank" class="btn-assistir">Assistir na Nuvem</a>
+        </div>
+    </div>
+
+</body>
+</html>
